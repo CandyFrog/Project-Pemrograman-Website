@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tetris Instruction</title>
+    <link rel="stylesheet" href="tetris-instruction.css" />
+    <script src="https://unpkg.com/feather-icons"></script>
+  </head>
+  <body>
+    <div class="instruction-container">
+      <h1><i data-feather="book-open"></i> How to Play Tetris</h1>
+      <p class="intro-text">
+        Berikut adalah panduan singkat cara bermain Tetris:
+      </p>
+
+      <div class="instruction-list">
+        <div class="instruction-item">
+          <i data-feather="arrow-left"></i>
+          <span
+            >Gunakan <b>←</b> dan <b>→</b> untuk menggerakkan balok ke kiri atau
+            kanan.</span
+          >
+        </div>
+
+        <div class="instruction-item">
+          <i data-feather="arrow-down"></i>
+          <span>Gunakan <b>↓</b> untuk mempercepat turunnya balok.</span>
+        </div>
+
+        <div class="instruction-item">
+          <i data-feather="rotate-cw"></i>
+          <span>Gunakan <b>↑</b> untuk memutar balok.</span>
+        </div>
+
+        <div class="instruction-item">
+          <i data-feather="target"></i>
+          <span
+            >Susun balok agar membentuk baris penuh tanpa celah untuk
+            mendapatkan poin.</span
+          >
+        </div>
+
+        <div class="instruction-item">
+          <i data-feather="alert-triangle"></i>
+          <span>Game berakhir jika balok menumpuk hingga ke atas layar.</span>
+        </div>
+      </div>
+
+      <div class="button-group">
+        <button class="btn back-btn" id="back-btn">
+          <i data-feather="arrow-left"></i> Back to Game
+        </button>
+        <button class="btn home-btn" id="home-btn">
+          <i data-feather="home"></i> Back to Home
+        </button>
+      </div>
+    </div>
+
+    <script>
+      feather.replace();
+    </script>
+    <script src="tetris-instruction.js"></script>
+  </body>
+</html>

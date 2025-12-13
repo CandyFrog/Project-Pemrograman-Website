@@ -1,0 +1,208 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #1e3a8a, #2563eb);
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+section {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 25px;
+  border-radius: 15px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+}
+
+.game--title {
+  font-size: 2rem;
+  color: #fff;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+  margin-bottom: 15px;
+}
+
+.subtitle {
+  color: #fff;
+  margin-bottom: 20px;
+  font-size: 1.2rem;
+}
+
+.mode-select {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.mode-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 25px 20px;
+  min-width: 140px;
+  border-radius: 15px;
+  border: 3px solid transparent;
+  transition: all 0.3s;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.mode-card i {
+  width: 40px;
+  height: 40px;
+}
+
+.mode-card span {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.mode-card small {
+  font-size: 0.85rem;
+  opacity: 0.9;
+}
+
+.mode-card.pvp {
+  background: linear-gradient(135deg, #fbbf24, #f59e0b);
+  color: #1e3a8a;
+  border-color: rgba(251, 191, 36, 0.5);
+}
+
+.mode-card.pvp:hover {
+  background: linear-gradient(135deg, #fcd34d, #fbbf24);
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(251, 191, 36, 0.5);
+}
+
+.mode-card.ai {
+  background: rgba(59, 130, 246, 0.8);
+  color: #fff;
+  border-color: rgba(59, 130, 246, 0.5);
+}
+
+.mode-card.ai:hover {
+  background: rgba(96, 165, 250, 0.9);
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(59, 130, 246, 0.5);
+}
+
+.game-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.game--container {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-template-rows: repeat(3, 100px);
+  background: rgba(255,255,255,0.2);
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 0 auto;
+  z-index: 2;
+}
+
+.cell {
+  width: 100px;
+  height: 100px;
+  border: 2px solid #fff;
+  font-size: 2.5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  color: #1e3a8a;
+  background: rgba(255,255,255,0.8);
+  transition: background 0.2s;
+}
+
+.cell:hover {
+  background: rgba(255,255,255,1);
+}
+
+#win-line {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 306px;
+  height: 306px;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.game--status {
+  font-size: 1.3rem;
+  color: #fff;
+  margin: 15px auto;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.4);
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.btn {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.restart {
+  background: linear-gradient(135deg, #fbbf24, #f59e0b);
+  color: #1e3a8a;
+  border: 2px solid rgba(251, 191, 36, 0.5);
+}
+
+.restart:hover {
+  background: linear-gradient(135deg, #fcd34d, #fbbf24);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(251, 191, 36, 0.5);
+}
+
+.instruction {
+  background: rgba(59, 130, 246, 0.8);
+  color: #fff;
+  border: 2px solid rgba(59, 130, 246, 0.5);
+}
+
+.instruction:hover {
+  background: rgba(96, 165, 250, 0.9);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(59, 130, 246, 0.5);
+}
+
+.home {
+  background: rgba(239, 68, 68, 0.8);
+  color: #fff;
+  border: 2px solid rgba(239, 68, 68, 0.5);
+}
+
+.home:hover {
+  background: rgba(248, 113, 113, 0.9);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(239, 68, 68, 0.5);
+}
+
+.mode {
+  background: rgba(255, 255, 255, 0.9);
+  color: #1e3a8a;
+  border: 2px solid rgba(251, 191, 36, 0.3);
+}
+
+.mode:hover {
+  background: rgba(251, 191, 36, 0.3);
+  color: #1e3a8a;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(251, 191, 36, 0.4);
+}

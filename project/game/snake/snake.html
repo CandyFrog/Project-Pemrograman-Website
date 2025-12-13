@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snake Game</title>
+  <link rel="stylesheet" href="snake.css">
+  <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+  <div class="container">
+    <h1><i data-feather="wind"></i> Snake Game</h1>
+
+    <canvas id="game" width="400" height="400"></canvas>
+
+    <div class="controls">
+      <button class="btn restart" id="restart-btn">
+        <i data-feather="rotate-cw"></i> Restart
+      </button>
+      <button class="btn instruction" id="instruction-btn">
+        <i data-feather="book-open"></i> Instruction
+      </button>
+      <button class="btn home" id="home-btn">
+        <i data-feather="arrow-left"></i> Back to Home
+      </button>
+    </div>
+  </div>
+
+  <script>
+    feather.replace();
+  </script>
+  <script src="snake.js"></script>
+</body>
+</html>

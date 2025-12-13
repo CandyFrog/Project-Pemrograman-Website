@@ -1,0 +1,72 @@
+body {
+  background: linear-gradient(135deg, #1e3a8a, #2563eb);
+  color: #fff;
+  font-family: "Segoe UI", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.instruction-container {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 600px;
+  width: 90%;
+  text-align: left;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+}
+
+h1 {
+  text-align: center;
+  color: #fbbf24;
+  margin-bottom: 15px;
+}
+
+ul {
+  margin-left: 20px;
+  line-height: 1.6;
+}
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.back-btn {
+  background: rgba(239, 68, 68, 0.8);
+  color: #fff;
+  border: 2px solid rgba(239, 68, 68, 0.5);
+}
+
+.back-btn:hover {
+  background: rgba(248, 113, 113, 0.9);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(239, 68, 68, 0.5);
+}
+
+.home-btn {
+  background: linear-gradient(135deg, #fbbf24, #f59e0b);
+  color: #1e3a8a;
+  border: 2px solid rgba(251, 191, 36, 0.5);
+}
+
+.home-btn:hover {
+  background: linear-gradient(135deg, #fcd34d, #fbbf24);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(251, 191, 36, 0.5);
+}
